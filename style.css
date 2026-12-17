@@ -167,6 +167,8 @@
       footer .container { flex-direction:column; } .tag-one { right:-10px; } .tag-two { left:-8px; }
     }
 
-    img{
-      object-fit: contain;
-    }
+   #element {
+    font-size: 25px;
+    color: #60a5fa;
+    font-weight: bold;
+  }
